@@ -1,0 +1,6 @@
+Mon PC :
+cd /D D:\dev\BattleDev\projet_aoc\src\main\java\advent\a2026
+
+PC boulot :
+
+cd /D C:\dev\BattleDev\projet_aoc\src\main\java\advent\a2026

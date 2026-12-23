@@ -1,0 +1,1 @@
+Solution exo 2 = 22430

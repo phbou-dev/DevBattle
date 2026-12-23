@@ -1,0 +1,29 @@
++----+-------------------------------------------------+-------------------------------------------------+
+|Day |  Exo 1                                          |  Exo 2                                          |
++----+-------------------------------------------------+-------------------------------------------------+
+| 01 | Listes (O)                                      | Tables de hachage (O)                           |
+| 02 | Listes (O)                                      | Listes (+)                                      |
+| 03 | Regex (O)                                       | Regex (O)                                       |
+| 04 | Array2D (O)                                     | Array2D (O)                                     |
+| 05 | Listes (O)                                      | Graphe / DFS récursif (+)                       |
+| 06 | Array2D (O)                                     | Array2D (+)                                     |
+| 07 | Combinatoire (O)                                | Combinatoire (O)                                |
+| 08 | Géométrie sur Array2D (O)                       | Géométrie sur Array2D (O)                       |
+| 09 | Algo (+)                                        | Algo (+)                                        |
+| 10 | BFS (+)                                         | BFS (++)                                        |
+| 11 | Algo (O)                                        | Recursivité (+)                                 |
+| 12 | BFS (+)                                         | Array2D (++)                                    |
+| 13 | Combinatoire (O)                                | Math (+)                                        |
+| 14 | Array2D (O)                                     | Array2D (+)                                     |
+| 15 | Array2D (+)                                     | Array2D (++)                                    |
+| 16 | Dijkstra (++)                                   | Dijkstra (+++)                                  |
+| 17 | Interpréteur de commandes                       | Reverse ingenering (+++)                        |
+| 18 | BFS                                             | BFS                                             |
+| 19 | DP                                              | DP                                              |
+| 20 | Array2D (+)                                     | Array2D (++)                                    |
+| 21 | Combinatoire                                    | DP                                              |
+| 22 | Bitwise (o)                                     | Bitwise (++)                                    |
+| 23 | Graphes (+)                                     | Graphes (+++) / JGraphT (O)                     |
+| 24 | Algo boucles / conditions (O)                   | Circuit logique / graphe (O)                    |
+| 25 | Array2D (+)                                     |                                                 |
++----+-------------------------------------------------+-------------------------------------------------+

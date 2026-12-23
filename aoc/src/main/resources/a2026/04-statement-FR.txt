@@ -1,0 +1,38 @@
+--- Jour 4 : Quai Périlleux ---
+Le train en constante croissance s’arrête lentement près d’une série de conteneurs d’expédition au port ultra-secret du Pôle Nord. Bien que ces conteneurs contiennent sûrement beaucoup de choses utiles, les Elfes recherchent spécifiquement une cargaison de paraboles.
+
+Les conteneurs d’expédition sont normalement bien organisés, mais les choses sont légèrement en désordre à cause de la météo récente. Même les codes-barres sur les conteneurs ont été trop abîmés pour pouvoir être lus clairement !
+
+Vous devrez réparer les codes-barres des conteneurs avant de pouvoir retrouver les paraboles. Vous allez faire une liste de tous les codes-barres existants, mais l’un des Elfes semble avoir anticipé cette situation et a déjà préparé la liste (votre entrée de puzzle) pour vous.
+
+Chaque ligne de texte dans la liste représente un seul code-barres. Les codes-barres sont constitués d’une liste ordonnée de six couleurs : rouge (r), orange (o), jaune (y), vert (g), bleu (b) et violet (v).
+
+Cependant, aucun des codes-barres n’est en bon état, et certaines parties sont illisibles ; lorsqu’une couleur ne peut pas être déterminée, un point d’interrogation (?) est utilisé à la place.
+
+Par exemple :
+
+rgbrgbrgbr
+?rv
+o??v???y
+??bg?v??
+??b?????
+???
+En raison des dommages, tous les codes-barres doivent être réimprimés. Une imprimante à code-barres est disponible, mais son utilisation coûte de l’argent à cause d’un accord de licence dont personne ne se souvient vraiment.
+
+Étrangement, l’imprimante à code-barres facture par instruction et non en fonction de la longueur du code-barres à imprimer. Chaque instruction consiste en une seule couleur, et une fois que vous appuyez sur "imprimer", elle répète cette liste d’instructions jusqu’à ce qu’elle ait produit un code-barres de la longueur désirée. (Une fois un code-barres imprimé, la mémoire de l’imprimante est automatiquement effacée, donc vous ne pouvez pas réutiliser les instructions entre les codes-barres.)
+
+Ainsi, pour produire le code-barres rgbrgbrgbr, vous pourriez fournir à l’imprimante les instructions rgbrgbrgbr, mais cela serait plus coûteux que nécessaire. À la place, vous devez fournir la séquence d’instructions la plus courte possible. Si vous donnez simplement rgb, alors l’imprimante répétera cette séquence jusqu’à atteindre la longueur correcte, produisant exactement le résultat désiré rgbrgbrgbr (le dernier gb ou les futurs rgb seront automatiquement coupés). Ainsi, le moins d’instructions que vous pouvez donner à l’imprimante pour produire rgbrgbrgbr est 3.
+
+Le code-barres suivant, ?rv, contient une couleur illisible. Ces couleurs n’étaient probablement pas importantes de toute façon, donc vous pouvez demander à l’imprimante de produire n’importe quelle couleur à ces positions. Ainsi, bien que des instructions comme orv produiraient un code-barres correspondant aux deux couleurs connues aux bonnes positions, vous pouvez être plus efficace ; les instructions vr ne coûtent que 2 et produisent le code-barres vrv (coupant le prochain rvrvrvr...), correspondant à toutes les couleurs connues du code-barres que vous essayez de remplacer.
+
+Le code-barres o??v???y nécessite un minimum de cinq instructions pour être reproduit, telles que ovyvo. Ces instructions produiraient le code-barres ovyvoovy.
+
+Le code-barres ??bg?v?? nécessite un minimum de quatre instructions ; une façon de le faire est bvbg, produisant bvbgbvbg.
+
+Le code-barres ??b????? nécessite un minimum d’une instruction, b, qui produit bbbbbbbb.
+
+Le code-barres complètement illisible ??? peut être remplacé en envoyant n’importe quelle instruction à l’imprimante, donc le nombre minimum d’instructions requises est un (par exemple, r, qui produirait rrr).
+
+Ainsi, dans cet exemple, le nombre total d’instructions requises pour produire chaque code-barres est de 16 (3 + 2 + 5 + 4 + 1 + 1).
+
+Calculez le nombre minimum d’instructions requis pour réimprimer chaque code-barres de la liste. Quel est le nombre total d’instructions requises ?

@@ -18,9 +18,9 @@ async function demo () {
 
 }
 
-async function resolve1(lines, debug) {
+async function resolve1(lines, target, debug) {
     const { Context, em } = await init();
-    const { Solver, Int } = new Context('main');
+    const { Solver, Real } = new Context('main');
     
     lines = lines.map(line => line.trim());
         
@@ -67,9 +67,9 @@ async function resolve1(lines, debug) {
     let unknowns = new Map();
     variables.forEach(variable => {
         let key_x = variable + "_x";
-        unknowns.set(key_x, Int.const(key_x));
+        unknowns.set(key_x, Real.const(key_x));
         let key_y = variable + "_y";
-        unknowns.set(key_y, Int.const(key_y));
+        unknowns.set(key_y, Real.const(key_y));
     });
     
     const s = new Solver();
@@ -105,7 +105,8 @@ async function resolve1(lines, debug) {
     //if (res === 'sat') {
       const m = s.model();
       unknowns.forEach((v, k) => console.log(k, "=", m.eval(v).toString()));
-      result = m.eval(unknowns.get("SHOVEL_x")).toString() + "," + m.eval(unknowns.get("SHOVEL_y")).toString();
+      result = Math.floor(m.eval(unknowns.get(target + "_x")))
+                + "," + Math.floor(m.eval(unknowns.get(target + "_y")));
     //}
         
     console.log("result", result)
@@ -129,11 +130,14 @@ console.time("traitement");
 //demo();
 (async () => {
   await demo()
-  if (await resolve1(linesSample, true) != "10185,13797") throw new Error("A")
+  if (await resolve1(linesSample, "SHOVEL", true) != "10185,13797") throw new Error("A")
   console.log("exo 1 / sample OK");
 
-  if (await resolve1(lines, false) != "11165,19104") throw new Error("B")
+  if (await resolve1(lines, "SHOVEL", false) != "11165,19104") throw new Error("B")
   console.log("exo 1 / jdd OK");
+
+  if (await resolve1(lines, "X", false) != "11999,14259") throw new Error("B")
+  console.log("exo 2 / jdd OK");
 })();
 
 //let resolve1Ret = resolve1(linesSample, true);
